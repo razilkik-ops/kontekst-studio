@@ -1,0 +1,1477 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Школа актерского и ораторского мастерства</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&amp;family=Manrope:wght@600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css?v=112" />
+    <style>
+      @media (min-width: 1081px) {
+        .site-header { left: 0 !important; right: 0 !important; padding: 0 !important; }
+        .header-shell {
+          display: grid !important;
+          grid-template-columns: 230px minmax(0, 1fr) 340px !important;
+          grid-template-rows: 70px 47px !important;
+          column-gap: 18px !important;
+          width: 100% !important;
+          max-width: none !important;
+          padding: 4px 54px 0 !important;
+        }
+        .header-top-row, .header-top-main, .header-utility-row { display: contents !important; }
+        .brand {
+          grid-column: 1 !important; grid-row: 1 / 3 !important; align-self: center !important;
+          justify-self: start !important; width: 220px !important; gap: 4px !important; margin: 0 !important;
+        }
+        .brand-top-line, .brand-bottom-line { width: 126px !important; height: 2px !important; }
+        .brand-logo { width: 220px !important; max-width: 100% !important; }
+        .header-utility-items {
+          grid-column: 2 !important; grid-row: 1 !important; display: flex !important;
+          align-items: center !important; justify-content: center !important; gap: 6px !important;
+          width: min(617px, 100%) !important; height: 52px !important; align-self: center !important;
+          justify-self: center !important; position: static !important; left: auto !important; transform: translateX(65px) !important;
+        }
+        .header-utility-link {
+          flex: 0 0 180px !important; width: 180px !important; min-width: 0 !important;
+          min-height: 52px !important; height: 52px !important; padding: 7px 10px 6px !important;
+          font-size: 11px !important; line-height: 1.2 !important; white-space: nowrap !important;
+        }
+        .header-utility-link-map { flex-basis: 245px !important; width: 245px !important; height: 52px !important; }
+        .header-utility-link-map .header-utility-copy > span:last-child { font-size: 9.5px !important; line-height: 1.15 !important; white-space: nowrap !important; }
+        .header-utility-icon { width: 15px !important; height: 15px !important; margin-top: 1px !important; }
+        .header-utility-label { font-size: 8px !important; }
+        .header-actions {
+          grid-column: 3 !important; grid-row: 1 !important; display: flex !important;
+          align-items: center !important; justify-content: flex-end !important; gap: 8px !important;
+          width: 100% !important; height: 58px !important; align-self: center !important;
+        }
+        .header-actions .main-nav-socials {
+          position: static !important; display: flex !important; flex-direction: column !important;
+          align-items: center !important; gap: 4px !important; padding: 0 !important; border: 0 !important;
+          transform: none !important; align-self: center !important;
+        }
+        .header-actions a.main-nav-social {
+          display: inline-flex !important; align-items: center !important; justify-content: center !important;
+          place-items: center !important; width: 28px !important; min-width: 28px !important; height: 28px !important; margin: 0 !important;
+          border: 1px solid #d6d6d6 !important; background: #fff !important;
+        }
+        .header-actions .main-nav-social svg { display: block !important; width: 16px !important; height: 16px !important; }
+        .header-cta-button {
+          grid-column: auto !important; grid-row: auto !important; width: 205px !important;
+          min-height: 58px !important; height: 58px !important; padding-inline: 13px !important; font-size: 12px !important;
+        }
+        .header-nav-row { grid-column: 2 / 4 !important; grid-row: 2 !important; border: 0 !important; }
+        .main-nav {
+          justify-content: flex-start !important; height: 47px !important; min-height: 47px !important;
+          padding: 0 !important; overflow: visible !important;
+        }
+        .main-nav-links {
+          position: static !important; display: flex !important; align-items: center !important;
+          justify-content: flex-start !important; gap: 8px !important; width: max-content !important;
+          flex: 0 0 auto !important; margin-left: var(--main-nav-offset, 0px) !important; transform: none !important; overflow: visible !important;
+        }
+        .main-nav-links a { min-height: 28px !important; padding-inline: 0 !important; font-size: 14px !important; }
+      }
+      @media (min-width: 1081px) and (max-width: 1360px) {
+        .header-shell { grid-template-columns: 220px minmax(0, 1fr) 250px !important; column-gap: 14px !important; padding-inline: 32px !important; }
+        .brand, .brand-logo { width: 210px !important; }
+        .header-utility-items { width: min(514px, 100%) !important; gap: 5px !important; transform: none !important; }
+        .header-utility-link { flex-basis: 145px !important; width: 145px !important; padding-inline: 8px !important; font-size: 10px !important; }
+        .header-utility-link-map { flex-basis: 214px !important; width: 214px !important; }
+        .header-cta-button { width: 213px !important; font-size: 11px !important; }
+        .main-nav-links { gap: 7px !important; }
+        .main-nav-links a { font-size: 12px !important; }
+      }
+      @media (max-width: 1080px) {
+        .header-utility-link { white-space: nowrap !important; }
+        .header-actions { display: flex !important; flex-wrap: wrap; align-items: center; gap: 8px; }
+        .header-actions .main-nav-socials { display: flex !important; flex-direction: row !important; gap: 8px; padding: 0; border: 0; }
+        .header-actions a.main-nav-social {
+          display: inline-flex !important; align-items: center; justify-content: center;
+          width: 42px !important; min-width: 42px !important; height: 42px !important;
+          border: 1px solid #d6d6d6; background: #fff;
+        }
+        .header-actions .main-nav-social svg { width: 20px !important; height: 20px !important; }
+      }
+      @media (max-width: 720px) {
+        .header-actions { width: 100%; flex-direction: column; align-items: stretch; }
+        .header-actions .main-nav-socials { justify-content: flex-start; }
+        .header-actions .header-cta-button { width: 100% !important; }
+      }
+    </style>
+    <style>
+      /* Keep the values row on one line as the viewport gets narrower. */
+      @media (max-width: 1200px) {
+        .storyboard-tags {
+          flex-wrap: nowrap;
+          justify-content: space-between;
+          gap: 6px;
+        }
+
+        .storyboard-tags span {
+          flex: 1 1 0;
+          min-width: 0;
+          min-height: 32px;
+          padding-inline: 8px;
+          font-size: 9px;
+          letter-spacing: 0.05em;
+          white-space: nowrap;
+        }
+      }
+
+      @media (max-width: 720px) {
+        .storyboard-tags {
+          justify-content: flex-start;
+          overflow-x: auto;
+          overflow-y: hidden;
+          scrollbar-width: none;
+          padding-bottom: 3px;
+        }
+
+        .storyboard-tags::-webkit-scrollbar { display: none; }
+
+        .storyboard-tags span {
+          flex: 0 0 auto;
+          min-height: 30px;
+          padding-inline: 7px;
+          font-size: 8px;
+        }
+      }
+    </style>
+    <style>
+      /* Give the footer intro a readable width on tablet and compact desktop layouts. */
+      @media (max-width: 1400px) {
+        .footer-brand-cell {
+          grid-template-columns: 1fr;
+          gap: 14px;
+        }
+
+        .footer-brand-text {
+          max-width: 42ch;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-shell">
+        <div class="header-top-row">
+          <div class="header-top-main">
+            <a class="brand" href="#top" aria-label="Школа актерского и ораторского мастерства">
+              <span class="brand-top-line" aria-hidden="true"></span>
+              <img
+                class="brand-logo"
+                src="./logo-kontekst-black.svg"
+                alt="Школа актерского и ораторского мастерства"
+              />
+              <span class="brand-bottom-line" aria-hidden="true"></span>
+            </a>
+
+            <div class="header-utility-row" aria-label="Контактная информация">
+              <div class="header-utility-items">
+                <a
+                  class="header-utility-link header-utility-link-map"
+                  href="https://yandex.by/maps/?text=%D0%93%D0%BE%D0%BC%D0%B5%D0%BB%D1%8C%2C%20%D1%83%D0%BB.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%2010%D0%90%2C%20%D0%BF%D0%BE%D0%BC.%20906"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <span class="header-utility-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M12 22s7-6.4 7-12a7 7 0 1 0-14 0c0 5.6 7 12 7 12Zm0-9.1a2.9 2.9 0 1 1 0-5.8 2.9 2.9 0 0 1 0 5.8Z"
+                        fill="currentColor"
+                      />
+                    </svg>
+                  </span>
+                  <span class="header-utility-copy">
+                    <span class="header-utility-label">Адрес</span>
+                    <span>Гомель, ул. Интернациональная 10А</span>
+                  </span>
+                </a>
+                <a
+                  class="header-utility-link header-utility-link-muted"
+                  href="mailto:Artnutak@gmail.com"
+                >
+                  <span class="header-utility-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M3 6.5A2.5 2.5 0 0 1 5.5 4h13A2.5 2.5 0 0 1 21 6.5v11a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5Zm2 .5v.2l6.6 4.8a.7.7 0 0 0 .8 0L19 7.2V7a1 1 0 0 0-1-1h-12a1 1 0 0 0-1 1Zm14 2.1-5.7 4.1a2.7 2.7 0 0 1-3.2 0L5 9.1v8.4a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1Z"
+                        fill="currentColor"
+                      />
+                    </svg>
+                  </span>
+                  <span class="header-utility-copy">
+                    <span class="header-utility-label">Email</span>
+                    <span>Artnutak@gmail.com</span>
+                  </span>
+                </a>
+                <a class="header-utility-link" href="tel:+375291492803">
+                  <span class="header-utility-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M7 4.5c.4-.4 1-.6 1.6-.4l2.5.8c.7.2 1.1 1 .9 1.7l-.6 2.1a1.5 1.5 0 0 1-1.5 1.1H9c.9 2 2.5 3.8 4.5 4.8l.3-.9a1.5 1.5 0 0 1 1.8-.9l2.3.6c.8.2 1.3 1 1.1 1.8l-.6 2.3c-.2.6-.7 1.1-1.4 1.2-1.8.2-4.4-.4-7.5-3.5C6.4 14 5.8 11.4 6 9.6c.1-.6.5-1.2 1-1.5Z"
+                        fill="currentColor"
+                      />
+                    </svg>
+                  </span>
+                  <span class="header-utility-copy">
+                    <span class="header-utility-label">Телефон</span>
+                    <span>+375 (29) 149-28-03</span>
+                  </span>
+                </a>
+              </div>
+
+              <div class="header-actions">
+                <div class="main-nav-socials" aria-label="Социальные сети">
+                  <a
+                    class="main-nav-social"
+                    href="https://vk.com/club154474185"
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label="VK"
+                  >
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M4.9 7.8c.1 5.6 2.9 8.9 7.8 8.9h.3v-3.1c1.8.2 3.1 1.5 3.7 3.1h2.6c-.8-2.9-2.8-4.5-4.1-5.1 1.3-.8 3-2.7 3.4-3.8h-2.4c-.5 1.1-2 2.9-3.2 3v-3h-2.4v5.3c-1.2-.3-2.8-2.1-2.9-5.3z"
+                        fill="currentColor"
+                      />
+                    </svg>
+                  </a>
+                  <a
+                    class="main-nav-social"
+                    href="https://www.instagram.com/kontekst_teatr_kursy_gomel/"
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label="Instagram"
+                  >
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M7.2 3h9.6A4.2 4.2 0 0 1 21 7.2v9.6a4.2 4.2 0 0 1-4.2 4.2H7.2A4.2 4.2 0 0 1 3 16.8V7.2A4.2 4.2 0 0 1 7.2 3m0 1.8A2.4 2.4 0 0 0 4.8 7.2v9.6a2.4 2.4 0 0 0 2.4 2.4h9.6a2.4 2.4 0 0 0 2.4-2.4V7.2a2.4 2.4 0 0 0-2.4-2.4zm10.1 1.3a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2M12 7.4A4.6 4.6 0 1 1 7.4 12 4.6 4.6 0 0 1 12 7.4m0 1.8A2.8 2.8 0 1 0 14.8 12 2.8 2.8 0 0 0 12 9.2"
+                        fill="currentColor"
+                      />
+                    </svg>
+                  </a>
+                </div>
+
+                <a class="cta-button header-cta-button" href="#signup">
+                  <span>Записаться</span>
+                  <span class="header-cta-arrow" aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <button
+            class="header-burger"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-header-panel"
+            aria-label="Открыть меню"
+          >
+            <span class="header-burger-lines" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </span>
+          </button>
+        </div>
+
+        <div class="header-nav-row" id="mobile-header-panel">
+          <nav class="main-nav" aria-label="Основная навигация">
+            <div class="main-nav-links" role="list">
+                <div class="main-nav-item"><a href="#news">Новости</a></div>
+                <div class="main-nav-item"><a href="#about">О нас</a></div>
+                <div class="main-nav-item"><a href="#programs">Программы</a></div>
+                <div class="main-nav-item"><a href="#reviews">Отзывы</a></div>
+                <div class="main-nav-item"><a href="#contacts">Контакты</a></div>
+              </div>
+
+          </nav>
+          <span class="nav-active-indicator" aria-hidden="true"></span>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-shell">
+          <figure
+            class="hero-gallery hero-slider"
+            data-hero-slider
+            aria-label="Фотографии театральной студии"
+            aria-roledescription="carousel"
+          >
+            <div class="hero-intro">
+              <p class="hero-school-line">
+                ШКОЛА АКТЕРСКОГО И ОРАТОРСКОГО МАСТЕРСТВА
+              </p>
+              <h1 class="hero-title">
+                Пространство для личностной трансформации и внутренней свободы
+              </h1>
+            </div>
+
+            <div class="hero-slider-track">
+              <figure class="hero-slide is-active" data-hero-slide>
+                <img
+                  src="./performance-green.jpg"
+                  alt="Репетиция театральной постановки в зелёном свете"
+                />
+              </figure>
+              <figure class="hero-slide" data-hero-slide>
+                <img
+                  src="./performance-white.jpg"
+                  alt="Детская театральная постановка на сцене"
+                />
+              </figure>
+              <figure class="hero-slide" data-hero-slide>
+                <img
+                  src="./performance-stage-purple.jpg"
+                  alt="Сценическая постановка в фиолетовом свете"
+                />
+              </figure>
+              <figure class="hero-slide" data-hero-slide>
+                <img
+                  src="./performance-stage-blue.jpg"
+                  alt="Театральная сцена в синем свете"
+                />
+              </figure>
+              <figure class="hero-slide" data-hero-slide>
+                <img
+                  src="./performance-stage-white.jpg"
+                  alt="Актёры на сцене перед зрителями"
+                />
+              </figure>
+            </div>
+            <div class="hero-slider-dots" role="tablist" aria-label="Выбор фотографии">
+              <button class="hero-slider-dot is-active" type="button" data-hero-dot="0" role="tab" aria-label="Фотография 1" aria-selected="true"></button>
+              <button class="hero-slider-dot" type="button" data-hero-dot="1" role="tab" aria-label="Фотография 2" aria-selected="false"></button>
+              <button class="hero-slider-dot" type="button" data-hero-dot="2" role="tab" aria-label="Фотография 3" aria-selected="false"></button>
+              <button class="hero-slider-dot" type="button" data-hero-dot="3" role="tab" aria-label="Фотография 4" aria-selected="false"></button>
+              <button class="hero-slider-dot" type="button" data-hero-dot="4" role="tab" aria-label="Фотография 5" aria-selected="false"></button>
+            </div>
+          </figure>
+
+          <div class="hero-stage" id="news">
+            <article class="hero-news-card" aria-labelledby="hero-news-title">
+              <p class="hero-kicker">Ближайший набор</p>
+              <h2 id="hero-news-title">Открыта запись на новый сезон</h2>
+              <p class="hero-description">
+                Формируем группы для малышей, детей, подростков и взрослых.
+                Есть отдельные индивидуальные занятия по актерскому и
+                ораторскому мастерству.
+              </p>
+
+              <div class="hero-news-points">
+                <p>Старт новых групп в удобное вечернее и выходное время.</p>
+                <p>Пробное знакомство, сценическая речь, пластика и практика.</p>
+                <p>Форматы для сцены, жизни, бизнеса и внутренней свободы.</p>
+              </div>
+            </article>
+
+            <figure class="hero-art">
+              <img
+                src="./hero-collage-transparent.png"
+                alt="Театральный коллаж с актерскими образами"
+              />
+            </figure>
+
+            <a class="hero-reserve-button" href="#signup">
+              Забронировать место на курсе
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="info-section" id="about">
+        <div class="section-shell">
+          <div class="storyboard-section">
+            <div class="storyboard-copy">
+              <div class="section-head section-head-compact">
+                <p class="section-label">Философия</p>
+                <h2 class="section-title">О нас / Наша философия</h2>
+              </div>
+              <p class="storyboard-lead">
+                Мы создаем живое пространство, где человек раскрывает голос,
+                тело, чувственность и становится свободнее в проявлении себя.
+              </p>
+              <p class="storyboard-text">
+                Наша философия строится на уважении к личности, бережной
+                практике и настоящем сценическом опыте для детей и взрослых.
+              </p>
+              <div class="storyboard-tags" aria-label="Ценности студии">
+                <span>Сцена</span>
+                <span>Вызов</span>
+                <span>Голос</span>
+                <span>Тело</span>
+                <span>Игра</span>
+                <span>Энергия</span>
+                <span>Атмосфера</span>
+              </div>
+
+              <div class="storyboard-notes">
+                <article class="storyboard-note-card">
+                  <h3>Зачем это вам</h3>
+                  <p>
+                    Стать увереннее и свободнее в общении, развить речь,
+                    воображение и эмоциональный интеллект.
+                  </p>
+                </article>
+                <article class="storyboard-note-card">
+                  <h3>Наш метод</h3>
+                  <p>
+                    Малые группы, практика вместо сухой теории и настоящие
+                    показы как часть процесса.
+                  </p>
+                </article>
+              </div>
+            </div>
+
+            <figure class="storyboard-media">
+              <img
+                src="./about-philosophy-v1.png"
+                alt="Репетиция в театральной студии с педагогом и группой"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="info-section learn-section" id="learn">
+        <div class="section-shell">
+          <div class="skills-board">
+            <div class="section-head section-head-compact">
+              <p class="section-label">Результат</p>
+              <h2 class="section-title">У нас вы научитесь</h2>
+            </div>
+
+            <div class="skills-grid">
+              <article class="skill-card">
+                <div class="skill-card-icon skill-card-icon-speech" aria-hidden="true"></div>
+                <h3>Говорить ясно</h3>
+                <p>
+                  Развивать сценическую речь, дикцию, дыхание и уверенную
+                  подачу без зажимов.
+                </p>
+              </article>
+              <article class="skill-card">
+                <div class="skill-card-icon skill-card-icon-freedom" aria-hidden="true"></div>
+                <h3>Быть свободнее</h3>
+                <p>
+                  Чувствовать себя спокойно в общении, выступлениях и новых
+                  ситуациях.
+                </p>
+              </article>
+              <article class="skill-card">
+                <div class="skill-card-icon skill-card-icon-body" aria-hidden="true"></div>
+                <h3>Работать с телом</h3>
+                <p>
+                  Осваивать пластику, внимание, выразительность и присутствие
+                  на сцене и в жизни.
+                </p>
+              </article>
+              <article class="skill-card">
+                <div class="skill-card-icon skill-card-icon-audience" aria-hidden="true"></div>
+                <h3>Пленять аудиторию</h3>
+                <p>
+                  Уверенно выступать, импровизировать и доносить свою мысль до
+                  зрителя или собеседника.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="schedule-section" id="schedule">
+        <div class="section-shell">
+          <div class="program-board" id="programs">
+            <h2 class="program-board-title">Программы</h2>
+            <p class="program-board-note">
+              Групповые и индивидуальные форматы для детей, подростков и
+              взрослых.
+            </p>
+
+            <div class="program-tabs" aria-label="Переключатель направлений">
+              <button
+                class="program-tab program-tab-active"
+                type="button"
+                data-tab-target="theatre-panel"
+                aria-selected="true"
+                aria-controls="theatre-panel"
+              >
+                Актерское мастерство
+              </button>
+              <button
+                class="program-tab"
+                type="button"
+                data-tab-target="oratory-panel"
+                aria-selected="false"
+                aria-controls="oratory-panel"
+              >
+                Ораторское мастерство
+              </button>
+            </div>
+
+            <div class="program-panels">
+              <div
+                class="program-panel program-panel-active"
+                id="theatre-panel"
+                data-tab-panel
+              >
+                <div class="program-cards" id="kids-courses">
+                  <article class="program-card program-card-age">
+                    <div class="program-card-head">
+                      <img
+                        class="program-card-visual"
+                        src="./age-4-5.png"
+                        alt="Девочка дошкольного возраста на театральной сцене"
+                      />
+                      <p class="program-card-segment">Малыши</p>
+                      <h3>4–5 лет</h3>
+                    </div>
+                    <div class="program-card-details" id="program-details-1" aria-hidden="true">
+                      <div class="program-card-details-inner">
+                        <p class="program-card-line">Суббота</p>
+                        <p class="program-card-line">10:00 – 11:00</p>
+                        <p class="program-card-text">
+                          Игра, воображение, мягкое знакомство со сценой и
+                          творческой свободой.
+                        </p>
+                        <p class="program-card-price">190 BYN <span>/ месяц</span></p>
+                      </div>
+                    </div>
+                    <div class="program-card-button-row">
+                      <button class="program-card-button" type="button" aria-expanded="false" aria-controls="program-details-1">Подробнее</button>
+                    </div>
+                  </article>
+
+                  <article class="program-card program-card-age">
+                    <div class="program-card-head">
+                      <img
+                        class="program-card-visual"
+                        src="./age-6-9.png"
+                        alt="Дети младшего школьного возраста на актерском занятии"
+                      />
+                      <p class="program-card-segment">Дети</p>
+                      <h3>6–9 лет</h3>
+                    </div>
+                    <div class="program-card-details" id="program-details-2" aria-hidden="true">
+                      <div class="program-card-details-inner">
+                        <p class="program-card-line">Вторник, Четверг</p>
+                        <p class="program-card-line">17:00 – 18:30</p>
+                        <p class="program-card-text">
+                          Актерское мастерство, сценическая речь, внимание и
+                          пластика.
+                        </p>
+                        <p class="program-card-price">220 BYN <span>/ месяц</span></p>
+                      </div>
+                    </div>
+                    <div class="program-card-button-row">
+                      <button class="program-card-button" type="button" aria-expanded="false" aria-controls="program-details-2">Подробнее</button>
+                    </div>
+                  </article>
+
+                  <article class="program-card program-card-age">
+                    <div class="program-card-head">
+                      <img
+                        class="program-card-visual"
+                        src="./age-10-17.png"
+                        alt="Подросток в выразительной сценической позе"
+                      />
+                      <p class="program-card-segment">Подростки</p>
+                      <h3>10–17 лет</h3>
+                    </div>
+                    <div class="program-card-details" id="program-details-3" aria-hidden="true">
+                      <div class="program-card-details-inner">
+                        <p class="program-card-line">Понедельник, Среда, Пятница</p>
+                        <p class="program-card-line">18:00 – 20:00</p>
+                        <p class="program-card-text">
+                          Импровизация, партнерство, речь, сценическое мышление и
+                          уверенность.
+                        </p>
+                        <p class="program-card-price">260 BYN <span>/ месяц</span></p>
+                      </div>
+                    </div>
+                    <div class="program-card-button-row">
+                      <button class="program-card-button" type="button" aria-expanded="false" aria-controls="program-details-3">Подробнее</button>
+                    </div>
+                  </article>
+
+                  <article class="program-card program-card-age" id="adults-courses">
+                    <div class="program-card-head">
+                      <img
+                        class="program-card-visual"
+                        src="./age-adults.png"
+                        alt="Взрослая группа на театральном разборе"
+                      />
+                      <p class="program-card-segment">18+</p>
+                      <h3>Вечерняя группа</h3>
+                    </div>
+                    <div class="program-card-details" id="program-details-4" aria-hidden="true">
+                      <div class="program-card-details-inner">
+                        <p class="program-card-line">Вторник, Четверг</p>
+                        <p class="program-card-line">19:00 – 21:00</p>
+                        <p class="program-card-text">
+                          Актерское мастерство, раскрепощение, сценическая речь и
+                          работа с образом.
+                        </p>
+                        <p class="program-card-price">320 BYN <span>/ месяц</span></p>
+                      </div>
+                    </div>
+                    <div class="program-card-button-row">
+                      <button class="program-card-button" type="button" aria-expanded="false" aria-controls="program-details-4">Подробнее</button>
+                    </div>
+                  </article>
+
+                  <article class="program-card program-card-age program-card-private">
+                    <div class="program-card-head">
+                      <img
+                        class="program-card-visual"
+                        src="./acting-course.png"
+                        alt="Индивидуальный формат по актерскому мастерству"
+                      />
+                      <p class="program-card-segment">Дети / 18+</p>
+                      <h3>Индивидуальные занятия</h3>
+                    </div>
+                    <div class="program-card-details" id="program-details-5" aria-hidden="true">
+                      <div class="program-card-details-inner">
+                        <p class="program-card-line">По записи</p>
+                        <p class="program-card-line">Гибкий график</p>
+                        <p class="program-card-text">
+                          Персональная программа под запрос: сцена, речь, зажимы,
+                          самопрезентация.
+                        </p>
+                        <p class="program-card-price">от 90 BYN <span>/ занятие</span></p>
+                      </div>
+                    </div>
+                    <div class="program-card-button-row">
+                      <button class="program-card-button" type="button" aria-expanded="false" aria-controls="program-details-5">Подробнее</button>
+                    </div>
+                  </article>
+                </div>
+              </div>
+
+              <div class="program-panel" id="oratory-panel" data-tab-panel hidden>
+                <div class="oratory-offers">
+                  <article class="oratory-offer-card">
+                    <span class="oratory-offer-line" aria-hidden="true"></span>
+                    <h3>Групповые занятия</h3>
+                    <p class="oratory-offer-text">
+                      Для выступлений, переговоров, презентаций и уверенной
+                      речи в работе и жизни.
+                    </p>
+                    <div class="oratory-offer-meta">
+                      <p><strong>Формат:</strong> мини-группа до 12 человек</p>
+                      <p><strong>Занятия:</strong> 2 раза в неделю по 2 часа</p>
+                      <p><strong>Фокус:</strong> речь, дикция, структура, подача</p>
+                    </div>
+                    <a class="intensive-banner-button" href="#signup">
+                      Записаться
+                    </a>
+                  </article>
+
+                  <article class="oratory-offer-card oratory-offer-card-dark">
+                    <span class="oratory-offer-line" aria-hidden="true"></span>
+                    <h3>Индивидуальные занятия</h3>
+                    <p class="oratory-offer-text">
+                      Подготовка к выступлению, прокачка самопрезентации,
+                      голос, спокойствие и работа под вашу задачу.
+                    </p>
+                    <div class="oratory-offer-meta">
+                      <p><strong>График:</strong> по согласованию</p>
+                      <p><strong>Подходит:</strong> экспертам, руководителям, студентам</p>
+                      <p><strong>Формат:</strong> 1 на 1 с педагогом</p>
+                    </div>
+                    <a class="intensive-banner-button" href="#signup">
+                      Записаться
+                    </a>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="info-section" id="speech">
+        <div class="section-shell">
+          <div class="speech-editorial">
+            <div class="speech-editorial-copy">
+              <div class="section-head section-head-compact section-head-light">
+                <p class="section-label">Голос</p>
+                <h2 class="section-title">Ораторское мастерство</h2>
+              </div>
+              <p class="speech-editorial-lead">
+                Групповой и индивидуальный формат для тех, кто хочет звучать
+                увереннее, яснее и спокойнее в любой публичной ситуации.
+              </p>
+
+              <div class="speech-editorial-points">
+                <article>
+                  <h3>Для бизнеса</h3>
+                  <p>
+                    Переговоры, продажи, презентации, самопрезентация и
+                    лидерская подача.
+                  </p>
+                </article>
+                <article>
+                  <h3>Индивидуальные занятия</h3>
+                  <p>
+                    Персональный темп, работа с зажимами, подготовка к важному
+                    выступлению или собеседованию.
+                  </p>
+                </article>
+                <article>
+                  <h3>Для жизни и сцены</h3>
+                  <p>
+                    Четкая речь, дикция, дыхание, спокойствие перед камерой и
+                    свобода в общении.
+                  </p>
+                </article>
+              </div>
+            </div>
+
+            <figure class="speech-editorial-media">
+              <img
+                src="./speech-mastery-v1.png"
+                alt="Занятие по ораторскому мастерству со взрослой группой"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="info-section" id="teachers">
+        <div class="section-shell">
+          <div class="teachers-showcase">
+            <h2 class="teachers-showcase-title">ПРЕПОДАВАТЕЛИ</h2>
+
+            <div class="teachers-showcase-grid">
+              <article class="teacher-spotlight-card">
+                <div class="teacher-spotlight-photo teacher-spotlight-photo-anna">
+                  <img
+                    src="./anna-smirnova-v1.png"
+                    alt="Анна Смирнова"
+                  />
+                </div>
+                <div class="teacher-spotlight-copy">
+                  <h3>Анна Смирнова</h3>
+                  <p>
+                    Актриса театра и кино, педагог по актерскому мастерству
+                  </p>
+                </div>
+              </article>
+
+              <article class="teacher-spotlight-card">
+                <div class="teacher-spotlight-photo teacher-spotlight-photo-maria">
+                  <img
+                    src="./maria-vlasova-v1.png"
+                    alt="Мария Власова"
+                  />
+                </div>
+                <div class="teacher-spotlight-copy">
+                  <h3>Мария Власова</h3>
+                  <p>
+                    Хореограф, педагог по пластике и сценическому движению
+                  </p>
+                </div>
+              </article>
+
+              <a
+                class="teachers-showcase-all"
+                href="#signup"
+                aria-label="Перейти к форме записи"
+              >
+                <span class="teachers-showcase-all-icon" aria-hidden="true">
+                  <img src="./arrow-right.svg" alt="" />
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="final-suite" id="reviews">
+        <div class="section-shell">
+          <div class="final-suite-shell">
+            <section class="final-atmosphere-panel" aria-labelledby="final-atmosphere-title">
+                <div class="section-head section-head-compact final-suite-head">
+                  <p class="section-label">Атмосфера</p>
+                  <h2 class="section-title" id="final-atmosphere-title">
+                    Отзывы и моменты со сцены
+                  </h2>
+                </div>
+
+                <div class="final-atmosphere-grid">
+                  <div class="final-media-slider" aria-label="Моменты со сцены">
+                    <div class="final-media-stage">
+                      <figure class="final-media-slide is-active" data-review-media-slide>
+                        <img
+                          src="./speech-course.png"
+                          alt="Сценический микрофон в драматичном свете"
+                        />
+                      </figure>
+                      <figure class="final-media-slide" data-review-media-slide>
+                        <img
+                          src="./acting-course.png"
+                          alt="Участник актерского курса на черно-белом портрете"
+                        />
+                      </figure>
+                    </div>
+
+                    <div class="final-slider-controls" aria-label="Управление отзывами">
+                      <button type="button" data-review-prev aria-label="Предыдущий отзыв">←</button>
+                      <button type="button" data-review-next aria-label="Следующий отзыв">→</button>
+                    </div>
+                  </div>
+
+                  <div class="final-reviews-list" data-review-slider aria-live="polite">
+                    <article class="final-review-card">
+                      <p class="review-label">Отзыв родителя</p>
+                      <p>
+                        «После курса дочь стала свободнее общаться и с
+                        удовольствием выходит на сцену. Для нас это была
+                        большая внутренняя победа».
+                      </p>
+                      <strong>Марина, мама ученицы 8 лет</strong>
+                    </article>
+
+                    <article class="final-review-card">
+                      <p class="review-label">Отзыв участника</p>
+                      <p>
+                        «Пришел за речью для работы, а получил больше:
+                        спокойствие, уверенность и понимание, как держать
+                        внимание аудитории».
+                      </p>
+                      <strong>Игорь, участник ораторского интенсива</strong>
+                    </article>
+                  </div>
+                </div>
+            </section>
+
+            <div class="final-cta-grid" id="signup">
+              <div class="final-cta-copy">
+                <p class="section-label">Старт</p>
+                <h2 class="section-title">Оставьте заявку на обучение</h2>
+                <p class="final-cta-note">
+                  Подберем формат, расскажем про группу и поможем выбрать
+                  лучший старт для ребенка или взрослого.
+                </p>
+                <ul class="final-cta-list">
+                  <li>Ответим на вопросы по расписанию и возрасту</li>
+                  <li>Подскажем, с чего начать без опыта</li>
+                  <li>Свяжем форму с Telegram, CRM или callback</li>
+                </ul>
+              </div>
+
+              <figure class="final-cta-media">
+                <img
+                  src="./signup-portrait-v3.png"
+                  alt="Педагог театральной студии с планшетом"
+                />
+              </figure>
+
+              <form class="signup-form final-cta-form">
+                <label>
+                  ФИО
+                  <input
+                    type="text"
+                    name="name"
+                    placeholder="Фамилия, имя, отчество"
+                  />
+                </label>
+                <label>
+                  Телефон
+                  <input
+                    type="tel"
+                    name="phone"
+                    placeholder="+375 (29) 000-00-00"
+                  />
+                </label>
+                <label>
+                  Направление
+                  <select name="course">
+                    <option>Актерское мастерство</option>
+                    <option>Ораторское мастерство</option>
+                    <option>Индивидуальные занятия</option>
+                    <option>Пробное занятие</option>
+                  </select>
+                </label>
+                <button class="cta-button signup-submit final-cta-submit" type="submit">
+                  Стать учеником
+                </button>
+                <p class="final-cta-disclaimer">
+                  Нажимая кнопку, вы соглашаетесь на обработку персональных
+                  данных.
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="standalone-faq-section" id="faq" aria-labelledby="final-faq-title">
+        <div class="section-shell">
+          <div class="final-faq-panel standalone-faq-panel">
+            <div class="standalone-faq-heading">
+              <p class="section-label">Вопросы</p>
+              <h2 class="section-title" id="final-faq-title">
+                Часто задаваемые вопросы
+              </h2>
+            </div>
+
+            <div class="faq-list final-faq-list">
+              <details class="faq-item" open>
+                <summary>Нужен ли опыт, чтобы начать?</summary>
+                <p>
+                  Нет, программы рассчитаны и на новичков. Важнее интерес,
+                  регулярность и готовность пробовать.
+                </p>
+              </details>
+              <details class="faq-item">
+                <summary>Можно ли прийти на пробное занятие?</summary>
+                <p>
+                  Да, пробное занятие можно вынести в отдельный сценарий
+                  записи через кнопку заявки.
+                </p>
+              </details>
+              <details class="faq-item">
+                <summary>Какой результат будет у ученика?</summary>
+                <p>
+                  Результат зависит от возраста и цели: больше свободы в
+                  общении, уверенная речь, выразительность и готовность
+                  выходить к аудитории.
+                </p>
+              </details>
+              <details class="faq-item">
+                <summary>Подходит ли ораторский курс для бизнеса?</summary>
+                <p>
+                  Да, он особенно полезен для экспертов, руководителей,
+                  предпринимателей и всех, кто часто выступает перед людьми.
+                </p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contacts">
+      <div class="footer-shell">
+        <div class="footer-ribbon">
+          <section class="footer-cell footer-brand-cell" aria-label="О студии">
+            <div class="footer-wordmark">
+              <span>Театр-</span>
+              <span>студия</span>
+            </div>
+            <p class="footer-brand-text">
+              Пространство для тех, кто хочет говорить, чувствовать, действовать
+              и быть свободнее в себе.
+            </p>
+          </section>
+
+          <section class="footer-cell" aria-labelledby="footer-contacts-title">
+            <h3 class="footer-label" id="footer-contacts-title">Контакты</h3>
+            <div class="footer-contact-list">
+              <p><a href="tel:+375291492803">+375 (29) 149-28-03</a></p>
+              <p>Email: <a href="mailto:Artnutak@gmail.com">Artnutak@gmail.com</a></p>
+              <p>г. Гомель, ул. Интернациональная 10А</p>
+              <p>Пн-Пт 17:00-21:30, Сб-Вс 10:00-18:00</p>
+            </div>
+          </section>
+
+          <section class="footer-cell footer-map-cell" aria-labelledby="footer-map-title">
+            <h3 class="footer-label" id="footer-map-title">Как нас найти</h3>
+            <a
+              class="footer-map-preview"
+              href="https://yandex.by/maps/?text=%D0%93%D0%BE%D0%BC%D0%B5%D0%BB%D1%8C%2C%20%D1%83%D0%BB.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%2010%D0%90%2C%20%D0%BF%D0%BE%D0%BC.%20906"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Открыть адрес студии на карте"
+            >
+              <span class="footer-map-pin"></span>
+            </a>
+          </section>
+
+          <section class="footer-cell" aria-labelledby="footer-docs-title">
+            <h3 class="footer-label" id="footer-docs-title">Документы</h3>
+            <div class="footer-doc-list">
+              <a href="#" aria-label="Договор оферты">Договор оферты</a>
+              <a href="#" aria-label="Свидетельство о регистрации">
+                Свидетельство о регистрации
+              </a>
+              <a href="#" aria-label="Политика конфиденциальности">
+                Политика конфиденциальности
+              </a>
+            </div>
+          </section>
+
+          <section class="footer-cell footer-social-cell" aria-labelledby="footer-socials-title">
+            <h3 class="footer-label" id="footer-socials-title">Мы в соцсетях</h3>
+            <div class="footer-social-links">
+              <a
+                href="https://vk.com/club154474185"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="VK студии"
+                >VK</a
+              >
+              <a
+                href="https://www.instagram.com/kontekst_teatr_kursy_gomel/"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Instagram студии"
+                >Instagram</a
+              >
+            </div>
+            <p class="footer-copy">
+              Быстрый способ связаться со студией и посмотреть актуальные
+              анонсы, наборы и атмосферу занятий.
+            </p>
+          </section>
+        </div>
+      </div>
+    </footer>
+    <script>
+      (function () {
+        const header = document.querySelector(".site-header");
+        const burgerButton = document.querySelector(".header-burger");
+        const mobileBreakpoint = window.matchMedia("(max-width: 720px)");
+
+        const setMobileMenuState = (isOpen) => {
+          if (!header || !burgerButton) return;
+
+          header.classList.toggle("is-menu-open", isOpen);
+          burgerButton.setAttribute("aria-expanded", String(isOpen));
+          burgerButton.setAttribute(
+            "aria-label",
+            isOpen ? "Закрыть меню" : "Открыть меню",
+          );
+        };
+
+        if (header) {
+          const updateHeaderHeight = () => {
+            document.body.style.setProperty(
+              "--header-height",
+              `${header.offsetHeight}px`,
+            );
+          };
+
+          updateHeaderHeight();
+
+          if ("ResizeObserver" in window) {
+            new ResizeObserver(updateHeaderHeight).observe(header);
+          }
+
+          window.addEventListener("load", updateHeaderHeight);
+          window.setTimeout(updateHeaderHeight, 0);
+        }
+
+        if (burgerButton && header) {
+          burgerButton.addEventListener("click", () => {
+            const isOpen = !header.classList.contains("is-menu-open");
+            setMobileMenuState(isOpen);
+          });
+
+          document.querySelectorAll('.main-nav-links a[href^="#"]').forEach((link) => {
+            link.addEventListener("click", () => {
+              if (mobileBreakpoint.matches) {
+                setMobileMenuState(false);
+              }
+            });
+          });
+
+          const syncMobileMenu = () => {
+            if (!mobileBreakpoint.matches) {
+              setMobileMenuState(false);
+            }
+          };
+
+          if ("addEventListener" in mobileBreakpoint) {
+            mobileBreakpoint.addEventListener("change", syncMobileMenu);
+          } else if ("addListener" in mobileBreakpoint) {
+            mobileBreakpoint.addListener(syncMobileMenu);
+          }
+        }
+
+        const navRow = document.querySelector(".header-nav-row");
+        const navLinks = Array.from(
+          document.querySelectorAll('.main-nav-links a[href^="#"]'),
+        );
+        const addressCard = document.querySelector(".header-utility-link-map");
+
+        if (navRow && navLinks.length) {
+          const alignNavigationWithAddress = () => {
+            if (!addressCard || window.innerWidth <= 1080) {
+              navRow.style.removeProperty("--main-nav-offset");
+              return;
+            }
+
+            const addressRect = addressCard.getBoundingClientRect();
+            const navRect = navRow.getBoundingClientRect();
+            navRow.style.setProperty(
+              "--main-nav-offset",
+              `${Math.max(0, addressRect.left - navRect.left)}px`,
+            );
+          };
+
+          const linkSections = navLinks.map((link) => {
+            const sectionId = link.getAttribute("href").slice(1);
+            return {
+              link,
+              section: document.getElementById(sectionId),
+            };
+          });
+
+          const positionIndicator = (link) => {
+            if (!link) return;
+
+            const linkRect = link.getBoundingClientRect();
+            const navRect = navRow.getBoundingClientRect();
+            const horizontalPadding = 10;
+
+            navRow.style.setProperty(
+              "--active-nav-x",
+              `${linkRect.left - navRect.left - horizontalPadding}px`,
+            );
+            navRow.style.setProperty(
+              "--active-nav-width",
+              `${linkRect.width + horizontalPadding * 2}px`,
+            );
+
+            navLinks.forEach((item) => {
+              const isActive = item === link;
+              item.classList.toggle("is-current", isActive);
+              if (isActive) {
+                item.setAttribute("aria-current", "page");
+              } else {
+                item.removeAttribute("aria-current");
+              }
+            });
+          };
+
+          const updateActiveLink = () => {
+            alignNavigationWithAddress();
+            const headerHeight = header ? header.offsetHeight : 0;
+            const marker = window.scrollY + headerHeight + 72;
+            let currentLink = navLinks[0];
+
+            linkSections.forEach(({ link, section }) => {
+              if (section && section.offsetTop <= marker) {
+                currentLink = link;
+              }
+            });
+
+            positionIndicator(currentLink);
+          };
+
+          navLinks.forEach((link) => {
+            link.addEventListener("click", () => positionIndicator(link));
+          });
+
+          window.addEventListener("scroll", updateActiveLink, {
+            passive: true,
+          });
+          window.addEventListener("resize", updateActiveLink);
+          window.addEventListener("load", updateActiveLink);
+          window.setTimeout(updateActiveLink, 0);
+        }
+
+        const programCardButtons = Array.from(
+          document.querySelectorAll(".program-card-button[aria-controls]"),
+        );
+        const programCardsGrid = document.querySelector(".program-cards");
+        const programCards = Array.from(
+          document.querySelectorAll(".program-card-age"),
+        );
+        let programCardHeightFrame = null;
+
+        const syncCollapsedProgramCardHeight = () => {
+          if (
+            !programCardsGrid ||
+            !programCards.length ||
+            programCards.some((card) => card.classList.contains("is-expanded"))
+          ) {
+            return;
+          }
+
+          programCardsGrid.style.removeProperty(
+            "--program-card-collapsed-height",
+          );
+
+          window.cancelAnimationFrame(programCardHeightFrame);
+          programCardHeightFrame = window.requestAnimationFrame(() => {
+            const tallestCardHeight = Math.max(
+              ...programCards.map((card) => card.getBoundingClientRect().height),
+            );
+
+            programCardsGrid.style.setProperty(
+              "--program-card-collapsed-height",
+              `${Math.ceil(tallestCardHeight)}px`,
+            );
+          });
+        };
+
+        syncCollapsedProgramCardHeight();
+        window.addEventListener("load", syncCollapsedProgramCardHeight);
+        window.addEventListener("resize", syncCollapsedProgramCardHeight);
+
+        if (document.fonts && document.fonts.ready) {
+          document.fonts.ready.then(syncCollapsedProgramCardHeight);
+        }
+
+        programCardButtons.forEach((button) => {
+          const card = button.closest(".program-card-age");
+          const details = document.getElementById(
+            button.getAttribute("aria-controls"),
+          );
+
+          if (!card || !details) return;
+
+          details.addEventListener("transitionend", (event) => {
+            if (event.propertyName !== "height") return;
+
+            const isExpanded = button.getAttribute("aria-expanded") === "true";
+            if (isExpanded) {
+              details.style.height = "auto";
+            } else {
+              details.style.visibility = "hidden";
+              syncCollapsedProgramCardHeight();
+            }
+          });
+
+          button.addEventListener("click", () => {
+            const isExpanded = button.getAttribute("aria-expanded") === "true";
+            const nextExpandedState = !isExpanded;
+            const prefersReducedMotion = window.matchMedia(
+              "(prefers-reduced-motion: reduce)",
+            ).matches;
+            const currentHeight = details.getBoundingClientRect().height;
+
+            details.style.height = `${currentHeight}px`;
+            details.style.visibility = "visible";
+            details.getBoundingClientRect();
+
+            card.classList.toggle("is-expanded", nextExpandedState);
+            button.setAttribute("aria-expanded", String(nextExpandedState));
+            button.textContent = nextExpandedState ? "Свернуть" : "Подробнее";
+            details.setAttribute("aria-hidden", String(!nextExpandedState));
+
+            if (prefersReducedMotion) {
+              details.style.height = nextExpandedState ? "auto" : "0px";
+              details.style.visibility = nextExpandedState ? "visible" : "hidden";
+              if (!nextExpandedState) {
+                syncCollapsedProgramCardHeight();
+              }
+              return;
+            }
+
+            window.requestAnimationFrame(() => {
+              details.style.height = nextExpandedState
+                ? `${details.scrollHeight}px`
+                : "0px";
+            });
+          });
+        });
+
+        const tabs = Array.from(document.querySelectorAll(".program-tab"));
+        const panels = Array.from(document.querySelectorAll("[data-tab-panel]"));
+
+        if (!tabs.length || !panels.length) return;
+
+        tabs.forEach((tab) => {
+          tab.addEventListener("click", () => {
+            const targetId = tab.dataset.tabTarget;
+
+            tabs.forEach((item) => {
+              const isActive = item === tab;
+              item.classList.toggle("program-tab-active", isActive);
+              item.setAttribute("aria-selected", String(isActive));
+            });
+
+            panels.forEach((panel) => {
+              const isActive = panel.id === targetId;
+              panel.classList.toggle("program-panel-active", isActive);
+              panel.hidden = !isActive;
+            });
+          });
+        });
+
+        const heroSliders = Array.from(
+          document.querySelectorAll("[data-hero-slider]"),
+        );
+
+        heroSliders.forEach((slider) => {
+          const slides = Array.from(slider.querySelectorAll("[data-hero-slide]"));
+          const dots = Array.from(slider.querySelectorAll("[data-hero-dot]"));
+          const previous = slider.querySelector("[data-hero-prev]");
+          const next = slider.querySelector("[data-hero-next]");
+
+          if (slides.length < 2) return;
+
+          let activeIndex = 0;
+          let autoplayId = null;
+
+          const paint = (index) => {
+            activeIndex = (index + slides.length) % slides.length;
+
+            slides.forEach((slide, slideIndex) => {
+              const isActive = slideIndex === activeIndex;
+              slide.classList.toggle("is-active", isActive);
+              slide.setAttribute("aria-hidden", String(!isActive));
+            });
+
+            dots.forEach((dot, dotIndex) => {
+              const isActive = dotIndex === activeIndex;
+              dot.classList.toggle("is-active", isActive);
+              dot.setAttribute("aria-selected", String(isActive));
+            });
+          };
+
+          const goNext = () => paint(activeIndex + 1);
+          const goPrevious = () => paint(activeIndex - 1);
+
+          const startAutoplay = () => {
+            if (autoplayId !== null) return;
+            autoplayId = window.setInterval(goNext, 5200);
+          };
+
+          const stopAutoplay = () => {
+            if (autoplayId === null) return;
+            window.clearInterval(autoplayId);
+            autoplayId = null;
+          };
+
+          previous?.addEventListener("click", goPrevious);
+          next?.addEventListener("click", goNext);
+          dots.forEach((dot) => {
+            dot.addEventListener("click", () => {
+              paint(Number(dot.dataset.heroDot));
+            });
+          });
+
+          slider.addEventListener("mouseenter", stopAutoplay);
+          slider.addEventListener("mouseleave", startAutoplay);
+          slider.addEventListener("focusin", stopAutoplay);
+          slider.addEventListener("focusout", startAutoplay);
+
+          paint(0);
+          startAutoplay();
+        });
+
+        const reviewSliders = Array.from(
+          document.querySelectorAll("[data-review-slider]"),
+        );
+
+        reviewSliders.forEach((slider) => {
+          const cards = Array.from(
+            slider.querySelectorAll(".final-review-card"),
+          );
+          const sliderShell = slider.closest(".final-atmosphere-grid");
+          const mediaSlides = Array.from(
+            sliderShell?.querySelectorAll("[data-review-media-slide]") || [],
+          );
+          const previousButton = sliderShell?.querySelector("[data-review-prev]");
+          const nextButton = sliderShell?.querySelector("[data-review-next]");
+
+          if (cards.length < 2) return;
+
+          let activeIndex = 0;
+          let isAnimating = false;
+
+          const setSliderHeight = () => {
+            const heights = cards.map((card) => {
+              const clone = card.cloneNode(true);
+              clone.className = "final-review-card final-review-card-measure";
+              slider.appendChild(clone);
+              const height = clone.offsetHeight;
+              clone.remove();
+              return height;
+            });
+
+            const maxHeight = Math.max(...heights);
+            slider.style.setProperty(
+              "--review-slider-height",
+              `${maxHeight}px`,
+            );
+          };
+
+          const paintStates = (currentIndex, exitingIndex = -1) => {
+            const nextIndex = (currentIndex + 1) % cards.length;
+
+            cards.forEach((card, index) => {
+              card.classList.remove(
+                "is-active",
+                "is-next",
+                "is-exit",
+                "is-hidden",
+              );
+
+              if (index === currentIndex) {
+                card.classList.add("is-active");
+                return;
+              }
+
+              if (index === exitingIndex) {
+                card.classList.add("is-exit");
+                return;
+              }
+
+              if (index === nextIndex) {
+                card.classList.add("is-next");
+                return;
+              }
+
+              card.classList.add("is-hidden");
+            });
+          };
+
+          const paintMediaStates = (currentIndex) => {
+            if (!mediaSlides.length) return;
+
+            mediaSlides.forEach((slide, index) => {
+              const isActive = index === currentIndex % mediaSlides.length;
+              slide.classList.toggle("is-active", isActive);
+              slide.setAttribute("aria-hidden", String(!isActive));
+            });
+          };
+
+          const goTo = (direction) => {
+            if (isAnimating) return;
+
+            isAnimating = true;
+
+            const currentIndex = activeIndex;
+            const nextIndex =
+              (activeIndex + direction + cards.length) % cards.length;
+
+            paintStates(nextIndex, currentIndex);
+            paintMediaStates(nextIndex);
+
+            window.setTimeout(() => {
+              activeIndex = nextIndex;
+              paintStates(activeIndex);
+              isAnimating = false;
+            }, 560);
+          };
+
+          const goPrevious = () => goTo(-1);
+          const goNext = () => goTo(1);
+
+          setSliderHeight();
+          paintStates(activeIndex);
+          paintMediaStates(activeIndex);
+
+          previousButton?.addEventListener("click", goPrevious);
+          nextButton?.addEventListener("click", goNext);
+          window.addEventListener("resize", setSliderHeight);
+        });
+      })();
+    </script>
+  </body>
+</html>
